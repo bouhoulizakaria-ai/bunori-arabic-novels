@@ -1,0 +1,12 @@
+{
+  "name": "bunori-arabic-novels-repo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arabic-only filtered LNReader plugin manifest for Bunori",
+  "scripts": {
+    "sync": "node scripts/sync-arabic.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
